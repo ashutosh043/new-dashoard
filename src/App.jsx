@@ -10,9 +10,12 @@ import Settings from './pages/Settings'
 
 function App() {
 
-
+<MainLayout/>
   return (
     <>
+
+
+
 
  <BrowserRouter>
      <Routes>
