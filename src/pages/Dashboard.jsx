@@ -1,4 +1,4 @@
-import  Sidebar from '../layout/MainLayout';
+
 
 function Dashboard(){
 
@@ -7,7 +7,7 @@ function Dashboard(){
     
      return(
 <>
-<Sidebar/>
+
 
 
 </>

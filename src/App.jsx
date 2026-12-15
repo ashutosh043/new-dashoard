@@ -1,34 +1,36 @@
-
-import { BrowserRouter, Navigate, Route, Routes} from 'react-router-dom';
-import MainLayout from './layout/MainLayout';
+import {Navigate, BrowserRouter, Routes, Route } from "react-router-dom";
+import './index.css'
+import MainLayout from  './layout/MainLayout';
 import Dashboard from './pages/Dashboard';
-import Users from './pages/Products';
-import Products from './pages/Products';
 import Orders from './pages/Orders';
-import Profile from './pages/Profile';
-import Settings from './pages/Settings'
+import Products from './pages/Products'
+import Profile from './pages/Products';
+import Settings from './pages/Settings';
+import Users from './pages/Users';
+
+
 
 function App() {
 
-<MainLayout/>
   return (
     <>
 
+    <BrowserRouter>
+    <Routes>
+      <Route element={<MainLayout />}>
+      <Route path="/" element={<Navigate to={"/dashboard"} replace />} />
+           <Route path="/Dashboard" element={<Dashboard/>} />
+          <Route path="/Orders" element={<Orders/>} />
+          <Route path="/Products" element={<Products/>} />
+          <Route path="/Profile" element={<Profile/>}/>
+          <Route path="/Settings" element={<Settings/>} />
+          <Route path="/Users" element={<Users/>} />
+      </Route>
+    </Routes>
+    </BrowserRouter>
+      
 
 
-
- <BrowserRouter>
-     <Routes>
-        <Route element={<MainLayout/>}></Route>
-        <Route path="/" element={<Navigate to={"dashboard"} replace/>}/>
-        <Route path="dashboard" element={<Dashboard/>} />
-        <Route path="users" element={<Users/>}/>
-        <Route path="/products" element={<Products/>} />
-        <Route path="/orders" element={<Orders/>}/>
-        <Route path="/profile" element={<Profile/>}/>
-        <Route path="settings" element={<Settings/>} />
-     </Routes>
-</BrowserRouter>
     </>
   )
 }

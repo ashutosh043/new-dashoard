@@ -1,10 +1,28 @@
+import  Sidebar  from "./Sidebar";
+import { Outlet } from "react-router-dom"; 
+import Topbar from './Topbar';
 function MainLayout(){
 
     return(
         <>
 
+        <div className="main">
+             {/* sidebar  */}
+             <Sidebar/>
 
-       <h1>Hello World</h1> 
+
+             <div className="top-menu">
+                {/* TopMenu */}
+             <Topbar/>
+                <main>
+
+<Outlet></Outlet>
+
+                </main>
+
+             </div>
+
+        </div>
 
 
         </>
