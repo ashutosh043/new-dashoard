@@ -28,9 +28,9 @@ function Sidebar() {
                             <nav className="space-y-2">
 
                                 {group.items.map((item) => (
-                                    <NavLink key={item.path} to={item.path} className="flex items-center gap-3 px-4 py-3
-        text-gray-300 hover:bg-gray-800 rounded-lg transition
-        " >
+                                    <NavLink key={item.id} to={item.path} className={({isActive})=>`flex items-center gap-3 px-4 py-3
+        text-gray-300 hover:bg-gray-800 rounded-lg transition ${isActive ? " bg-indigo-600 rounded-lg text-white" : " text-gray-300"}` }  >  
+                                     <item.icon/>
                                         {item.label}
                                     </NavLink>
                                 ))}

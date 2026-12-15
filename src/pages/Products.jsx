@@ -9,7 +9,7 @@ function Products(){
 <>
 
 
-
+<h1>Products</h1>
 </>
 
      )

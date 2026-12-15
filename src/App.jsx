@@ -4,7 +4,7 @@ import MainLayout from  './layout/MainLayout';
 import Dashboard from './pages/Dashboard';
 import Orders from './pages/Orders';
 import Products from './pages/Products'
-import Profile from './pages/Products';
+import Profile from './pages/Profile';
 import Settings from './pages/Settings';
 import Users from './pages/Users';
 
