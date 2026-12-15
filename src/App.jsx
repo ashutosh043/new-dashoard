@@ -1,5 +1,5 @@
 
-import {Navigate, Route, Routes} from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes} from 'react-router-dom';
 import MainLayout from './layout/MainLayout';
 import Dashboard from './pages/Dashboard';
 import Users from './pages/Products';
@@ -13,14 +13,10 @@ function App() {
 
   return (
     <>
- 
 
-
- 
-
+ <BrowserRouter>
      <Routes>
         <Route element={<MainLayout/>}></Route>
-
         <Route path="/" element={<Navigate to={"dashboard"} replace/>}/>
         <Route path="dashboard" element={<Dashboard/>} />
         <Route path="users" element={<Users/>}/>
@@ -29,7 +25,7 @@ function App() {
         <Route path="/profile" element={<Profile/>}/>
         <Route path="settings" element={<Settings/>} />
      </Routes>
-
+</BrowserRouter>
     </>
   )
 }
